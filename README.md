@@ -26,6 +26,8 @@
 - Secure an Internship
 
 ## 📫 Connect With Me
-- LinkedIn: (Add your LinkedIn profile link here)
+
+- LinkedIn: [Monu Singh](https://www.linkedin.com/in/monu-singh-8721bb412/)
+- GitHub: [monusinghdevofficial-code](https://github.com/monusinghdevofficial-code)
 
 Thanks for visiting my profile! 😊
